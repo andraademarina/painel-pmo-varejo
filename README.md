@@ -2,7 +2,7 @@
 
 Dashboard em Power BI para acompanhar **prazo, custo e gargalos** de um portfólio de 12 projetos de uma rede de atacarejo: inaugurações e reformas de lojas, implantação de sistemas e expansão do centro de distribuição.
 
-> Base de dados **fictícia**, criada para estudo. Data de corte da análise: 30/11/2026.
+> Projeto de estudo feito a partir de um case prático, com base de dados **fictícia**. Data de corte da análise: 30/11/2026.
 
 ![Painel](painel_PMO.png)
 
@@ -10,7 +10,7 @@ Dashboard em Power BI para acompanhar **prazo, custo e gargalos** de um portfól
 
 ## Problema de negócio
 
-A diretoria precisava de uma visão única do portfólio para responder três perguntas:
+No cenário do case, a diretoria precisa de uma visão única do portfólio para responder três perguntas:
 
 1. Quais projetos estão atrasados?
 2. Quais projetos estão acima do orçamento?
